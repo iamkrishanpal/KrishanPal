@@ -1,2 +1,2 @@
 # KrishanPal
-Data Analyst Portfolio
+Data Analyst
