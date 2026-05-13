@@ -1,2 +1,1 @@
-# KrishanPal
 Data Analyst
